@@ -1,0 +1,7 @@
+name: build-test
+on: [workflow_dispatch]
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "build pipeline OK"
